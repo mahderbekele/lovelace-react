@@ -1,0 +1,32 @@
+.profiles-container {
+   /* display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between; */
+   display: grid;
+   grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+   gap: 20px;
+   justify-items: center;
+   margin-top: 5%;
+}
+
+h1 {
+   text-align: center;
+}
+
+.profile {
+   /* border: dashed 2px purple;
+   padding: 20px;
+   width: 85%;
+   margin-left: auto;
+   display: grid; */
+   grid-template-columns: 280px 1fr;
+   gap: 30px;
+   background: #EAF6FF;
+   border-left: 8px solid #eb96d8;
+    border-right: 8px solid #eb96d8;
+   padding: 25px 30px;
+   border-radius: 15px;
+   box-shadow: 0 4px 15px rgba(0, 201, 167, 0.15);
+   margin-bottom: 40px;
+   align-items: center;
+}
